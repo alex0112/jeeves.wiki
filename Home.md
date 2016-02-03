@@ -1,0 +1,1 @@
+Jeeves is an empty rails app configured without coffescript or turbolinks. Created for my own convenience.
